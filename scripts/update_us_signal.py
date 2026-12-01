@@ -230,9 +230,20 @@ def fetch_market_data(asof_et: date, offline_csv: Path | None = None) -> tuple[p
     start_str = (asof_et - timedelta(days=560)).isoformat()
     raw = None
     for attempt in range(3):
-        raw = yf.download(all_tickers, start=start_str, auto_adjust=False, progress=False)
-        if raw is not None and not raw.empty and "Close" in raw and not raw["Close"].dropna(how="all").empty:
-            break
+        raw = yf.download(
+            all_tickers,
+            start=start_str,
+            auto_adjust=False,
+            progress=False,
+            threads=False,
+        )
+        if raw is not None and not raw.empty and "Close" in raw:
+            close_ok = all(
+                (t in raw["Close"].columns and not raw["Close"][t].dropna().empty)
+                for t in SIGNAL_TICKERS
+            )
+            if close_ok:
+                break
         time.sleep(2.0 * (attempt + 1))
 
     if raw is None or raw.empty:
