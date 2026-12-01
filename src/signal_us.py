@@ -44,6 +44,7 @@ LIVE_MAP = {
 
 MODE_PRESETS = {
     "A": ("方案 US-A（主推 · 零杠杆四象限 4选2）", ["QQQ", "DBC", "GLD", "TLT"], 2, {}),
+    "M": ("方案 US-M（折中 · 50%A + 50%L 等效1.5x）", ["QQQ", "QLD", "DBC", "GLD", "TLT"], 2, {"QLD": 0.25}),
     "L": ("方案 US-L（进阶 · QLD 2x限仓 4选2）", ["QLD", "DBC", "GLD", "TLT"], 2, {"QLD": 0.50}),
     "S": ("方案 US-S（稳健 · 低波四象限 4选3）", ["QQQ", "DBC", "GLD", "TLT"], 3, {}),
 }
@@ -71,8 +72,8 @@ def get_us_slice_anchors(trading_days: pd.DatetimeIndex, exec_date: date):
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="方案 US-A/L/S 美股双切片多资产双动量实盘信号 CLI")
-    parser.add_argument("--mode", choices=["A", "L", "S"], default="A")
+    parser = argparse.ArgumentParser(description="方案 US-A/M/L/S 美股双切片多资产双动量实盘信号 CLI")
+    parser.add_argument("--mode", choices=["A", "M", "L", "S"], default="A")
     parser.add_argument("--cash", type=float, default=100_000.0, help="当前美元现金 / SGOV 市值 ($)")
     parser.add_argument("--deposit", type=float, default=0.0, help="本次追加美元本金 ($，顺买低配不卖旧仓)")
     parser.add_argument("--pos", nargs="*", default=[], help="当前持仓市值，如 QQQ=30000 DBC=40000")
@@ -90,7 +91,12 @@ def main() -> None:
     )
 
     title, assets, top_k, caps = MODE_PRESETS[args.mode]
-    cfg = StrategyConfig(title, assets, top_k=top_k, asset_caps=caps, abs_filter_mode="cash", no_trade_band=0.05)
+    if args.mode == "M":
+        sub_a = StrategyConfig("US-A", ["QQQ", "DBC", "GLD", "TLT"], top_k=2, abs_filter_mode="cash", no_trade_band=0.05)
+        sub_l = StrategyConfig("US-L", ["QLD", "DBC", "GLD", "TLT"], top_k=2, asset_caps={"QLD": 0.50}, abs_filter_mode="cash", no_trade_band=0.05)
+        cfg = StrategyConfig(title, assets, top_k=2, abs_filter_mode="cash", no_trade_band=0.05, blend_sub_configs=[sub_a, sub_l])
+    else:
+        cfg = StrategyConfig(title, assets, top_k=top_k, asset_caps=caps, abs_filter_mode="cash", no_trade_band=0.05)
 
     slice_a, slice_b, msg = get_us_slice_anchors(df.index, exec_dt)
     wa = compute_slice_weights(df.loc[:slice_a], cash_idx.loc[:slice_a], cfg)

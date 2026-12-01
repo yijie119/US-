@@ -42,6 +42,7 @@ class StrategyConfig:
     no_trade_band: float = 0.05
     slippage_bps: float = 2.0  # One-way slippage + spread in basis points (2 bps = 0.02%)
     initial_capital: float = 100_000.0
+    blend_sub_configs: Optional[List["StrategyConfig"]] = None
 
 
 @dataclass
@@ -61,6 +62,16 @@ def compute_slice_weights(
     cash_hist: Optional[pd.Series],
     cfg: StrategyConfig,
 ) -> Dict[str, float]:
+    if cfg.blend_sub_configs:
+        merged: Dict[str, float] = {}
+        n_sub = len(cfg.blend_sub_configs)
+        for sub_cfg in cfg.blend_sub_configs:
+            sw = compute_slice_weights(prices_hist, cash_hist, sub_cfg)
+            for k, v in sw.items():
+                merged[k] = merged.get(k, 0.0) + v / n_sub
+        s_tot = sum(merged.values())
+        return {k: v / s_tot for k, v in merged.items() if v > 1e-9} if s_tot > 0 else {cfg.safe_asset: 1.0}
+
     max_win = max(max(cfg.momentum_windows), cfg.vol_window + 1)
     if cfg.abs_filter_mode == "ma200":
         max_win = max(max_win, 200)

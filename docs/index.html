@@ -221,6 +221,10 @@
       grid-template-columns: repeat(5, 1fr);
       gap: 5px;
     }
+    .target-grid.cols-6 {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
     .t-pill {
       background: #f8fafc;
       border: 1px solid var(--line);
@@ -559,6 +563,7 @@
     <div class="preset-row">
       <select id="presetSelect" class="preset-select" aria-label="策略版本">
         <option value="US_A">方案 US-A · 全天候4选2（零杠杆主推）</option>
+        <option value="US_M">方案 US-M · 折中均衡（50%A+50%L · 1.5x）</option>
         <option value="US_L">方案 US-L · QLD 2x限仓≤50%（进阶）</option>
         <option value="US_S">方案 US-S · 全天候4选3（低波稳健）</option>
       </select>
@@ -1053,6 +1058,7 @@
     const grid = $("targetGrid");
     bar.innerHTML = "";
     grid.innerHTML = "";
+    grid.className = "target-grid num" + (preset.assets.length >= 5 ? " cols-6" : "");
 
     for (const a of preset.assets) {
       const w = preset.target_weights[a] || 0;

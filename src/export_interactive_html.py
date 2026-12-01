@@ -131,7 +131,7 @@ HTML_TEMPLATE = r"""<!doctype html>
     .group-title { font-size: .84rem; font-weight: 700; color: var(--muted-foreground, #475569); }
     .mini-action { font-size: .79rem; min-height: 28px; padding: 2px 9px; border-radius: 6px; }
 
-    .series { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+    .series { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 8px; }
     .series button {
       text-align: left; min-width: 0; padding: 9px 11px;
       background: color-mix(in srgb, var(--card, #ffffff) 96%, var(--foreground, #0f172a));
@@ -155,7 +155,7 @@ HTML_TEMPLATE = r"""<!doctype html>
     .holdings-heading h2 { margin: 0; font-size: clamp(17px, 2.8vw, 22px); line-height: 1.3; }
     #holdings-date { color: var(--muted-foreground, #475569); font-variant-numeric: tabular-nums; font-size: .92rem; }
     .mode-btn { font-size: .83rem; min-height: 32px; padding: 3px 10px; }
-    .holdings-keys { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px 8px; margin: 10px 0 4px; padding: 0; list-style: none; }
+    .holdings-keys { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 6px 8px; margin: 10px 0 4px; padding: 0; list-style: none; }
     .holdings-keys li { display: flex; gap: 6px; align-items: center; min-width: 0; font-size: .84rem; }
     .holdings-keys strong { color: var(--foreground, #0f172a); font-variant-numeric: tabular-nums; margin-left: auto; }
     .asset-swatch { display: inline-block; width: 11px; height: 11px; flex: none; border-radius: 2px; border: 1px solid rgba(0,0,0,.18); }
@@ -284,6 +284,7 @@ HTML_TEMPLATE = r"""<!doctype html>
         </div>
         <div class="mode-tabs" role="group" aria-label="切换持仓方案">
           <button type="button" class="mode-btn" data-hmode="us_a" aria-pressed="true">US-A (零杠杆4选2)</button>
+          <button type="button" class="mode-btn" data-hmode="us_m" aria-pressed="false">US-M (折中1.5x)</button>
           <button type="button" class="mode-btn" data-hmode="us_l" aria-pressed="false">US-L (QLD 2x限仓)</button>
           <button type="button" class="mode-btn" data-hmode="us_s" aria-pressed="false">US-S (稳健4选3)</button>
         </div>
@@ -395,8 +396,9 @@ HTML_TEMPLATE = r"""<!doctype html>
 
   const series = [
     { key: "us_a", group: "strat", name: "方案 US-A (零杠杆4选2)", color: "#0f766e", dash: "", width: 2.6, defaultOn: true },
+    { key: "us_m", group: "strat", name: "方案 US-M (折中1.5x)", color: "#d97706", dash: "", width: 2.3, defaultOn: true },
     { key: "us_l", group: "strat", name: "方案 US-L (QLD 2x限仓)", color: "#1d4ed8", dash: "", width: 2.2, defaultOn: true },
-    { key: "us_s", group: "strat", name: "方案 US-S (稳健4选3)", color: "#7c3aed", dash: "6 3", width: 1.9, defaultOn: true },
+    { key: "us_s", group: "strat", name: "方案 US-S (稳健4选3)", color: "#7c3aed", dash: "6 3", width: 1.8, defaultOn: false },
     { key: "bm_spy", group: "strat", name: "标普 500 (SPY)", color: "#64748b", dash: "2 3", width: 1.6, defaultOn: true },
     { key: "etf_qqq", group: "etf", name: "纳指 100 (QQQ)", color: "#dc2626", dash: "", width: 1.8, defaultOn: false },
     { key: "etf_dbc", group: "etf", name: "大宗商品 (DBC/PDBC)", color: "#ea580c", dash: "", width: 1.8, defaultOn: false },
@@ -407,6 +409,14 @@ HTML_TEMPLATE = r"""<!doctype html>
   const MODE_BUCKETS = {
     us_a: [
       { code: "QQQ", name: "QQQ 纳指100", color: "#dc2626", meta: "实盘可换 QQQM 0.15%", etfKey: "etf_qqq" },
+      { code: "DBC", name: "DBC 大宗商品", color: "#ea580c", meta: "无K-1可换 PDBC 0.59%", etfKey: "etf_dbc" },
+      { code: "GLD", name: "GLD 实物黄金", color: "#ca8a04", meta: "实盘可换 GLDM 0.10%", etfKey: "etf_gld" },
+      { code: "TLT", name: "TLT 20+年美债", color: "#2563eb", meta: "ER 0.15% · 通缩避险", etfKey: "etf_tlt" },
+      { code: "CASH", name: "SGOV 美元短债", color: "#cbd5e1", meta: "0-3M T-Bill 活期生息", etfKey: "etf_cash" },
+    ],
+    us_m: [
+      { code: "QQQ", name: "QQQ 纳指100 (50%A)", color: "#dc2626", meta: "实盘可换 QQQM 0.15%", etfKey: "etf_qqq" },
+      { code: "QLD", name: "QLD 纳指2x (≤25%)", color: "#7c3aed", meta: "50%L子仓 · 等效1.5x", etfKey: "etf_qld" },
       { code: "DBC", name: "DBC 大宗商品", color: "#ea580c", meta: "无K-1可换 PDBC 0.59%", etfKey: "etf_dbc" },
       { code: "GLD", name: "GLD 实物黄金", color: "#ca8a04", meta: "实盘可换 GLDM 0.10%", etfKey: "etf_gld" },
       { code: "TLT", name: "TLT 20+年美债", color: "#2563eb", meta: "ER 0.15% · 通缩避险", etfKey: "etf_tlt" },
@@ -711,7 +721,12 @@ HTML_TEMPLATE = r"""<!doctype html>
 
   function renderAttribution() {
     const h = curHoldings();
-    const modeNames = { us_a: "方案 US-A (零杠杆4选2)", us_l: "方案 US-L (QLD 2x限仓)", us_s: "方案 US-S (稳健4选3)" };
+    const modeNames = {
+      us_a: "方案 US-A (零杠杆4选2)",
+      us_m: "方案 US-M (折中50%A+50%L)",
+      us_l: "方案 US-L (QLD 2x限仓)",
+      us_s: "方案 US-S (稳健4选3)",
+    };
     const modeName = modeNames[activeHMode];
     get("attrib-title").textContent = `📊 当前区间 · 策略内各 ETF 真实贡献收益（${modeName}）`;
 
@@ -965,6 +980,7 @@ HTML_TEMPLATE = r"""<!doctype html>
       for (const b of modeButtons) b.setAttribute("aria-pressed", b.dataset.hmode === activeHMode);
       const titles = {
         us_a: "方案 US-A 收盘持仓（零杠杆 4选2 主推）",
+        us_m: "方案 US-M 收盘持仓（折中均衡 50%A + 50%L）",
         us_l: "方案 US-L 收盘持仓（QLD 2x限仓 4选2）",
         us_s: "方案 US-S 收盘持仓（低波稳健 4选3）",
       };
@@ -1037,12 +1053,15 @@ def build_interactive_html(output_path: Path = OUT_HTML) -> Path:
     cash = df["CASH"]
     pool_a = ["QQQ", "DBC", "GLD", "TLT"]
     pool_l = ["QLD", "DBC", "GLD", "TLT"]
+    pool_m = ["QQQ", "QLD", "DBC", "GLD", "TLT"]
 
     cfg_a = StrategyConfig("US-A", pool_a, top_k=2, abs_filter_mode="cash", no_trade_band=0.05, slippage_bps=2.0, initial_capital=100_000.0)
     cfg_l = StrategyConfig("US-L", pool_l, top_k=2, asset_caps={"QLD": 0.50}, abs_filter_mode="cash", no_trade_band=0.05, slippage_bps=2.0, initial_capital=100_000.0)
+    cfg_m = StrategyConfig("US-M", pool_m, top_k=2, abs_filter_mode="cash", no_trade_band=0.05, slippage_bps=2.0, initial_capital=100_000.0, blend_sub_configs=[cfg_a, cfg_l])
     cfg_s = StrategyConfig("US-S", pool_a, top_k=3, abs_filter_mode="cash", no_trade_band=0.05, slippage_bps=2.0, initial_capital=100_000.0)
 
     res_a = run_backtest(df, cash, cfg_a, start_date=START_COMMON)
+    res_m = run_backtest(df, cash, cfg_m, start_date=START_COMMON)
     res_l = run_backtest(df, cash, cfg_l, start_date=START_COMMON)
     res_s = run_backtest(df, cash, cfg_s, start_date=START_COMMON)
     dates = res_a.nav.index
@@ -1051,6 +1070,7 @@ def build_interactive_html(output_path: Path = OUT_HTML) -> Path:
         "dates": [d.strftime("%Y-%m-%d") for d in dates],
         "values": {
             "us_a": [float(x) for x in res_a.nav.reindex(dates).round(1).values],
+            "us_m": [float(x) for x in res_m.nav.reindex(dates).round(1).values],
             "us_l": [float(x) for x in res_l.nav.reindex(dates).round(1).values],
             "us_s": [float(x) for x in res_s.nav.reindex(dates).round(1).values],
             "bm_spy": [float(x) for x in run_buy_and_hold(df["SPY"], START_COMMON).reindex(dates).round(1).values],
@@ -1065,6 +1085,7 @@ def build_interactive_html(output_path: Path = OUT_HTML) -> Path:
 
     holdings_payload = {
         "us_a": extract_holdings_payload(res_a, df, pool_a, dates),
+        "us_m": extract_holdings_payload(res_m, df, pool_m, dates),
         "us_l": extract_holdings_payload(res_l, df, pool_l, dates),
         "us_s": extract_holdings_payload(res_s, df, pool_a, dates),
     }

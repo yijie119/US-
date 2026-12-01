@@ -66,3 +66,14 @@ def test_update_us_signal_strict_zero_lookahead(tmp_path: Path):
     assert p1["last_us_close_date"] == "2026-11-30"
     assert p1["presets"]["US_A"]["target_weights"] == p2["presets"]["US_A"]["target_weights"]
     assert p1["presets"]["US_L"]["target_weights"]["QLD"] <= 0.50 + 1e-6
+
+    # Verify US_M is exact 50/50 blend of US_A and US_L with QLD <= 25%
+    pm = p1["presets"]["US_M"]
+    pa = p1["presets"]["US_A"]
+    pl = p1["presets"]["US_L"]
+    assert pm["target_weights"]["QLD"] <= 0.25 + 1e-6
+    for a in pm["assets"]:
+        expected = 0.5 * pa["target_weights"].get(a, 0.0) + 0.5 * pl["target_weights"].get(a, 0.0)
+        assert abs(pm["target_weights"][a] - expected) < 1e-5
+    assert abs(pm["target_cash"] - 0.5 * (pa["target_cash"] + pl["target_cash"])) < 1e-5
+    assert pm["target_weights"] == p2["presets"]["US_M"]["target_weights"]

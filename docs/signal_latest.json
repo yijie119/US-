@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_et": "2026-12-01 10:05 ET",
-  "generated_at_cst": "2026-12-01 23:05 CST",
+  "generated_at_et": "2026-12-01 10:35 ET",
+  "generated_at_cst": "2026-12-01 23:35 CST",
   "asof_et_date": "2026-12-01",
   "exec_trade_date": "2026-12-01",
   "exec_trade_weekday": "周二",
@@ -212,7 +212,7 @@
           "QQQ": {
             "r63": -0.080814,
             "r126": -0.111991,
-            "r252": 0.076469,
+            "r252": 0.076468,
             "mom": -0.038779,
             "excess_mom": -0.060099,
             "rv60": 0.31574,
@@ -245,7 +245,7 @@
             "r252": -0.058456,
             "mom": -0.028679,
             "excess_mom": -0.049999,
-            "rv60": 0.113828,
+            "rv60": 0.113827,
             "score": -0.251949,
             "passed_abs": false
           }
@@ -315,9 +315,9 @@
             "r126": -0.028427,
             "r252": -0.077769,
             "mom": -0.03953,
-            "excess_mom": -0.060576,
+            "excess_mom": -0.060577,
             "rv60": 0.108188,
-            "score": -0.365379,
+            "score": -0.365381,
             "passed_abs": false
           }
         }
@@ -389,7 +389,7 @@
             "mom": -0.1372,
             "excess_mom": -0.158521,
             "rv60": 0.615739,
-            "score": -0.222822,
+            "score": -0.222823,
             "passed_abs": false
           },
           "DBC": {
@@ -418,7 +418,7 @@
             "r252": -0.058456,
             "mom": -0.028679,
             "excess_mom": -0.049999,
-            "rv60": 0.113828,
+            "rv60": 0.113827,
             "score": -0.251949,
             "passed_abs": false
           }
@@ -488,9 +488,9 @@
             "r126": -0.028427,
             "r252": -0.077769,
             "mom": -0.03953,
-            "excess_mom": -0.060576,
+            "excess_mom": -0.060577,
             "rv60": 0.108188,
-            "score": -0.365379,
+            "score": -0.365381,
             "passed_abs": false
           }
         }
@@ -557,7 +557,7 @@
           "QQQ": {
             "r63": -0.080814,
             "r126": -0.111991,
-            "r252": 0.076469,
+            "r252": 0.076468,
             "mom": -0.038779,
             "excess_mom": -0.060099,
             "rv60": 0.31574,
@@ -590,7 +590,7 @@
             "r252": -0.058456,
             "mom": -0.028679,
             "excess_mom": -0.049999,
-            "rv60": 0.113828,
+            "rv60": 0.113827,
             "score": -0.251949,
             "passed_abs": false
           }
@@ -661,9 +661,210 @@
             "r126": -0.028427,
             "r252": -0.077769,
             "mom": -0.03953,
-            "excess_mom": -0.060576,
+            "excess_mom": -0.060577,
             "rv60": 0.108188,
-            "score": -0.365379,
+            "score": -0.365381,
+            "passed_abs": false
+          }
+        }
+      }
+    },
+    "US_M": {
+      "label": "方案 US-M · 折中均衡（50%A + 50%L · 等效1.5x）",
+      "top_k": 2,
+      "assets": [
+        "QQQ",
+        "QLD",
+        "DBC",
+        "GLD",
+        "TLT"
+      ],
+      "asset_caps": {
+        "QLD": 0.25
+      },
+      "is_rebal_today": true,
+      "next_rebal": {
+        "is_us_open_today": true,
+        "today_weekday": "周二",
+        "next_rebal_date": "2026-12-15",
+        "next_rebal_weekday": "周二",
+        "next_rebal_signal_close_date": "2026-12-14",
+        "next_rebal_signal_close_weekday": "周一",
+        "next_rebal_label": "切片 B（本月第11交易日）",
+        "trading_days_until_next": 10
+      },
+      "target_weights": {
+        "QQQ": 0.0,
+        "QLD": 0.0,
+        "DBC": 0.5,
+        "GLD": 0.0,
+        "TLT": 0.0
+      },
+      "target_cash": 0.5,
+      "tranche_a": {
+        "signal_date": "2026-11-30",
+        "tbill_threshold": {
+          "r63": 0.009234,
+          "r126": 0.018147,
+          "r252": 0.036581,
+          "mom": 0.021321
+        },
+        "ranked": [
+          "DBC",
+          "QQQ",
+          "QLD",
+          "TLT",
+          "GLD"
+        ],
+        "top_selected": [
+          "DBC",
+          "QQQ",
+          "QLD"
+        ],
+        "positive": [
+          "DBC"
+        ],
+        "weights": {
+          "QQQ": 0.0,
+          "QLD": 0.0,
+          "DBC": 0.5,
+          "GLD": 0.0,
+          "TLT": 0.0
+        },
+        "cash_weight": 0.5,
+        "metrics": {
+          "QQQ": {
+            "r63": -0.080814,
+            "r126": -0.111991,
+            "r252": 0.076468,
+            "mom": -0.038779,
+            "excess_mom": -0.060099,
+            "rv60": 0.31574,
+            "score": -0.122819,
+            "passed_abs": false
+          },
+          "QLD": {
+            "r63": -0.186943,
+            "r126": -0.26308,
+            "r252": 0.038422,
+            "mom": -0.1372,
+            "excess_mom": -0.158521,
+            "rv60": 0.615739,
+            "score": -0.222823,
+            "passed_abs": false
+          },
+          "DBC": {
+            "r63": -0.061661,
+            "r126": -0.020674,
+            "r252": 0.333852,
+            "mom": 0.083839,
+            "excess_mom": 0.062519,
+            "rv60": 0.184349,
+            "score": 0.454784,
+            "passed_abs": true
+          },
+          "GLD": {
+            "r63": -0.186744,
+            "r126": -0.19236,
+            "r252": -0.133039,
+            "mom": -0.170714,
+            "excess_mom": -0.192035,
+            "rv60": 0.25396,
+            "score": -0.672209,
+            "passed_abs": false
+          },
+          "TLT": {
+            "r63": -0.000271,
+            "r126": -0.027309,
+            "r252": -0.058456,
+            "mom": -0.028679,
+            "excess_mom": -0.049999,
+            "rv60": 0.113827,
+            "score": -0.251949,
+            "passed_abs": false
+          }
+        }
+      },
+      "tranche_b": {
+        "signal_date": "2026-11-13",
+        "tbill_threshold": {
+          "r63": 0.008776,
+          "r126": 0.017879,
+          "r252": 0.036486,
+          "mom": 0.021047
+        },
+        "ranked": [
+          "DBC",
+          "QQQ",
+          "QLD",
+          "TLT",
+          "GLD"
+        ],
+        "top_selected": [
+          "DBC",
+          "QQQ",
+          "QLD"
+        ],
+        "positive": [
+          "DBC"
+        ],
+        "weights": {
+          "QQQ": 0.0,
+          "QLD": 0.0,
+          "DBC": 0.5,
+          "GLD": 0.0,
+          "TLT": 0.0
+        },
+        "cash_weight": 0.5,
+        "metrics": {
+          "QQQ": {
+            "r63": -0.067507,
+            "r126": -0.038909,
+            "r252": 0.099833,
+            "mom": -0.002194,
+            "excess_mom": -0.023241,
+            "rv60": 0.239592,
+            "score": -0.009158,
+            "passed_abs": false
+          },
+          "QLD": {
+            "r63": -0.154711,
+            "r126": -0.128035,
+            "r252": 0.093743,
+            "mom": -0.063001,
+            "excess_mom": -0.084048,
+            "rv60": 0.473913,
+            "score": -0.132938,
+            "passed_abs": false
+          },
+          "DBC": {
+            "r63": 0.007526,
+            "r126": -0.012825,
+            "r252": 0.381348,
+            "mom": 0.12535,
+            "excess_mom": 0.104303,
+            "rv60": 0.186032,
+            "score": 0.673808,
+            "passed_abs": true
+          },
+          "GLD": {
+            "r63": -0.123406,
+            "r126": -0.148194,
+            "r252": -0.079121,
+            "mom": -0.116907,
+            "excess_mom": -0.137954,
+            "rv60": 0.24277,
+            "score": -0.481555,
+            "passed_abs": false
+          },
+          "TLT": {
+            "r63": -0.012393,
+            "r126": -0.028427,
+            "r252": -0.077769,
+            "mom": -0.03953,
+            "excess_mom": -0.060577,
+            "rv60": 0.108188,
+            "score": -0.365381,
             "passed_abs": false
           }
         }

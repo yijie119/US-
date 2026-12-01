@@ -499,6 +499,44 @@ def generate_signal_payload(asof_et: date, now_et: datetime, offline_csv: Path |
             "tranche_b": tr_b,
         }
 
+    # Build US_M (Balanced Hybrid: 50% US_A + 50% US_L, single-account unified weights)
+    m_assets = ["QQQ", "QLD", "DBC", "GLD", "TLT"]
+    def _merge_tranche(tr1: dict, tr2: dict) -> dict:
+        m_metrics = {}
+        for a in m_assets:
+            m_metrics[a] = tr1["metrics"][a] if a in tr1["metrics"] else tr2["metrics"][a]
+        m_weights = {a: round(0.5 * tr1["weights"].get(a, 0.0) + 0.5 * tr2["weights"].get(a, 0.0), 6) for a in m_assets}
+        m_cash = round(0.5 * tr1["cash_weight"] + 0.5 * tr2["cash_weight"], 6)
+        m_ranked = sorted(m_assets, key=lambda x: m_metrics[x]["score"], reverse=True)
+        m_top = list(dict.fromkeys(tr1["top_selected"] + tr2["top_selected"]))
+        m_pos = [a for a in m_assets if m_weights[a] > 1e-6]
+        return {
+            "signal_date": tr1["signal_date"],
+            "tbill_threshold": tr1["tbill_threshold"],
+            "ranked": m_ranked,
+            "top_selected": m_top,
+            "positive": m_pos,
+            "weights": m_weights,
+            "cash_weight": m_cash,
+            "metrics": m_metrics,
+        }
+
+    pa, pl = presets["US_A"], presets["US_L"]
+    tr_a_m = _merge_tranche(pa["tranche_a"], pl["tranche_a"])
+    tr_b_m = _merge_tranche(pa["tranche_b"], pl["tranche_b"])
+    presets["US_M"] = {
+        "label": "方案 US-M · 折中均衡（50%A + 50%L · 等效1.5x）",
+        "top_k": 2,
+        "assets": m_assets,
+        "asset_caps": {"QLD": 0.25},
+        "is_rebal_today": is_exec_rebal and (not waiting_close),
+        "next_rebal": next_rebal,
+        "target_weights": {a: round(0.5 * pa["target_weights"].get(a, 0.0) + 0.5 * pl["target_weights"].get(a, 0.0), 6) for a in m_assets},
+        "target_cash": round(0.5 * pa["target_cash"] + 0.5 * pl["target_cash"], 6),
+        "tranche_a": tr_a_m,
+        "tranche_b": tr_b_m,
+    }
+
     now_cst = now_et.astimezone(CST)
     return {
         "schema_version": 1,
