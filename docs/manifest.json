@@ -1,0 +1,18 @@
+{
+  "name": "方案 US-A · 美股双动量实盘助手",
+  "short_name": "US实盘助手",
+  "description": "美股 4+1 全天候双切片双动量实盘限价下单计算器 (QQQM + PDBC + GLDM + TLT + SGOV)",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

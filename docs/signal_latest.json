@@ -1,0 +1,673 @@
+{
+  "schema_version": 1,
+  "generated_at_et": "2026-12-01 09:55 ET",
+  "generated_at_cst": "2026-12-01 22:55 CST",
+  "asof_et_date": "2026-12-01",
+  "exec_trade_date": "2026-12-01",
+  "exec_trade_weekday": "周二",
+  "expected_close_date": "2026-11-30",
+  "preorder_mode": false,
+  "waiting_close": false,
+  "data_ready_count": 6,
+  "pending_tickers": [],
+  "data_source": "yahoo_finance_live",
+  "last_us_close_date": "2026-11-30",
+  "tbill_apy_est": 0.0375,
+  "calendar": {
+    "cur_month": "2026-12",
+    "exec_td_num": 1,
+    "is_us_open_today": true,
+    "today_weekday": "周二",
+    "is_exec_rebal_day": true,
+    "exec_rebal_label": "切片 A（本月第1个美股交易日）",
+    "is_tranche_a_day": true,
+    "is_tranche_b_day": false,
+    "tranche_b_label": "2026-11 第10交易日收盘 (上月切片B)"
+  },
+  "warnings": [],
+  "asset_meta": {
+    "QQQ": {
+      "code": "QQQ",
+      "live_code": "QQQM",
+      "name": "纳指100 ETF (成长科技)",
+      "live_name": "Invesco NASDAQ 100 (QQQM)",
+      "short": "纳指100",
+      "quadrant": "增长 / 科技",
+      "er_classic": "0.20%",
+      "er_live": "0.15%",
+      "tax_note": "标准1099",
+      "color": "#2563eb"
+    },
+    "QLD": {
+      "code": "QLD",
+      "live_code": "QLD",
+      "name": "纳指100 2倍杠杆 (单切片限仓≤50%)",
+      "live_name": "ProShares Ultra QQQ 2x (QLD)",
+      "short": "纳指2x(≤50%)",
+      "quadrant": "增长 / 2x限仓",
+      "er_classic": "0.95%",
+      "er_live": "0.95%",
+      "tax_note": "标准1099 · ≤50%硬顶",
+      "color": "#7c3aed"
+    },
+    "DBC": {
+      "code": "DBC",
+      "live_code": "PDBC",
+      "name": "综合大宗商品 ETF (抗通胀)",
+      "live_name": "Invesco Optimum Yield Commodity (PDBC)",
+      "short": "大宗商品",
+      "quadrant": "通胀 / 滞胀",
+      "er_classic": "0.85% (K-1)",
+      "er_live": "0.59% (无K-1)",
+      "tax_note": "实盘用PDBC免K-1",
+      "color": "#059669"
+    },
+    "GLD": {
+      "code": "GLD",
+      "live_code": "GLDM",
+      "name": "实物黄金 ETF (货币信用避险)",
+      "live_name": "SPDR Gold MiniShares (GLDM)",
+      "short": "实物黄金",
+      "quadrant": "货币信用 / 避险",
+      "er_classic": "0.40%",
+      "er_live": "0.10%",
+      "tax_note": "无分红 · 无预扣税",
+      "color": "#d97706"
+    },
+    "TLT": {
+      "code": "TLT",
+      "live_code": "TLT",
+      "name": "20+年美国长期国债 ETF (衰退防御)",
+      "live_name": "iShares 20+ Year Treasury Bond (TLT)",
+      "short": "20年美债",
+      "quadrant": "通缩 / 衰退",
+      "er_classic": "0.15%",
+      "er_live": "0.15%",
+      "tax_note": "标准1099",
+      "color": "#0891b2"
+    },
+    "CASH": {
+      "code": "SHV",
+      "live_code": "SGOV",
+      "name": "0–3月美国超短国债 T-Bill (美元现金底仓)",
+      "live_name": "iShares 0-3 Month Treasury Bond (SGOV)",
+      "short": "短债现金",
+      "quadrant": "无风险底仓",
+      "er_classic": "0.15%",
+      "er_live": "0.09%",
+      "tax_note": "高流动性美元生息",
+      "color": "#64748b"
+    }
+  },
+  "latest_prices": {
+    "QQQ": {
+      "price": 658.15,
+      "date": "2026-11-30",
+      "chg_1d": 0.010999
+    },
+    "QLD": {
+      "price": 73.35,
+      "date": "2026-11-30",
+      "chg_1d": 0.0223
+    },
+    "DBC": {
+      "price": 29.37,
+      "date": "2026-11-30",
+      "chg_1d": -0.006091
+    },
+    "GLD": {
+      "price": 332.15,
+      "date": "2026-11-30",
+      "chg_1d": -0.006728
+    },
+    "TLT": {
+      "price": 81.51,
+      "date": "2026-11-30",
+      "chg_1d": 0.002953
+    },
+    "SHV": {
+      "price": 110.36,
+      "date": "2026-11-30",
+      "chg_1d": 9.1e-05
+    },
+    "QQQM": {
+      "price": 270.85,
+      "date": "2026-11-30",
+      "chg_1d": 0.010446
+    },
+    "PDBC": {
+      "price": 17.49,
+      "date": "2026-11-30",
+      "chg_1d": -0.005685
+    },
+    "GLDM": {
+      "price": 71.73,
+      "date": "2026-11-30",
+      "chg_1d": -0.005959
+    },
+    "SGOV": {
+      "price": 100.71,
+      "date": "2026-11-30",
+      "chg_1d": 0.0
+    }
+  },
+  "presets": {
+    "US_A": {
+      "label": "方案 US-A · 全天候4选2（零杠杆主推）",
+      "top_k": 2,
+      "assets": [
+        "QQQ",
+        "DBC",
+        "GLD",
+        "TLT"
+      ],
+      "asset_caps": {},
+      "is_rebal_today": true,
+      "next_rebal": {
+        "is_us_open_today": true,
+        "today_weekday": "周二",
+        "next_rebal_date": "2026-12-15",
+        "next_rebal_weekday": "周二",
+        "next_rebal_signal_close_date": "2026-12-14",
+        "next_rebal_signal_close_weekday": "周一",
+        "next_rebal_label": "切片 B（本月第11交易日）",
+        "trading_days_until_next": 10
+      },
+      "target_weights": {
+        "QQQ": 0.0,
+        "DBC": 0.5,
+        "GLD": 0.0,
+        "TLT": 0.0
+      },
+      "target_cash": 0.5,
+      "tranche_a": {
+        "signal_date": "2026-11-30",
+        "tbill_threshold": {
+          "r63": 0.009234,
+          "r126": 0.018147,
+          "r252": 0.036581,
+          "mom": 0.021321
+        },
+        "ranked": [
+          "DBC",
+          "QQQ",
+          "TLT",
+          "GLD"
+        ],
+        "top_selected": [
+          "DBC",
+          "QQQ"
+        ],
+        "positive": [
+          "DBC"
+        ],
+        "weights": {
+          "QQQ": 0.0,
+          "DBC": 0.5,
+          "GLD": 0.0,
+          "TLT": 0.0
+        },
+        "cash_weight": 0.5,
+        "metrics": {
+          "QQQ": {
+            "r63": -0.080814,
+            "r126": -0.111991,
+            "r252": 0.076468,
+            "mom": -0.038779,
+            "excess_mom": -0.060099,
+            "rv60": 0.31574,
+            "score": -0.122819,
+            "passed_abs": false
+          },
+          "DBC": {
+            "r63": -0.061661,
+            "r126": -0.020674,
+            "r252": 0.333852,
+            "mom": 0.083839,
+            "excess_mom": 0.062519,
+            "rv60": 0.184349,
+            "score": 0.454784,
+            "passed_abs": true
+          },
+          "GLD": {
+            "r63": -0.186744,
+            "r126": -0.19236,
+            "r252": -0.133039,
+            "mom": -0.170714,
+            "excess_mom": -0.192035,
+            "rv60": 0.25396,
+            "score": -0.672209,
+            "passed_abs": false
+          },
+          "TLT": {
+            "r63": -0.000271,
+            "r126": -0.027309,
+            "r252": -0.058456,
+            "mom": -0.028679,
+            "excess_mom": -0.049999,
+            "rv60": 0.113828,
+            "score": -0.251948,
+            "passed_abs": false
+          }
+        }
+      },
+      "tranche_b": {
+        "signal_date": "2026-11-13",
+        "tbill_threshold": {
+          "r63": 0.008776,
+          "r126": 0.017879,
+          "r252": 0.036486,
+          "mom": 0.021047
+        },
+        "ranked": [
+          "DBC",
+          "QQQ",
+          "TLT",
+          "GLD"
+        ],
+        "top_selected": [
+          "DBC",
+          "QQQ"
+        ],
+        "positive": [
+          "DBC"
+        ],
+        "weights": {
+          "QQQ": 0.0,
+          "DBC": 0.5,
+          "GLD": 0.0,
+          "TLT": 0.0
+        },
+        "cash_weight": 0.5,
+        "metrics": {
+          "QQQ": {
+            "r63": -0.067507,
+            "r126": -0.038909,
+            "r252": 0.099833,
+            "mom": -0.002194,
+            "excess_mom": -0.023241,
+            "rv60": 0.239592,
+            "score": -0.009158,
+            "passed_abs": false
+          },
+          "DBC": {
+            "r63": 0.007526,
+            "r126": -0.012825,
+            "r252": 0.381348,
+            "mom": 0.12535,
+            "excess_mom": 0.104303,
+            "rv60": 0.186032,
+            "score": 0.673808,
+            "passed_abs": true
+          },
+          "GLD": {
+            "r63": -0.123406,
+            "r126": -0.148194,
+            "r252": -0.079121,
+            "mom": -0.116907,
+            "excess_mom": -0.137954,
+            "rv60": 0.24277,
+            "score": -0.481555,
+            "passed_abs": false
+          },
+          "TLT": {
+            "r63": -0.012393,
+            "r126": -0.028427,
+            "r252": -0.077769,
+            "mom": -0.03953,
+            "excess_mom": -0.060577,
+            "rv60": 0.108188,
+            "score": -0.36538,
+            "passed_abs": false
+          }
+        }
+      }
+    },
+    "US_L": {
+      "label": "方案 US-L · QLD 2x限仓≤50%（进阶）",
+      "top_k": 2,
+      "assets": [
+        "QLD",
+        "DBC",
+        "GLD",
+        "TLT"
+      ],
+      "asset_caps": {
+        "QLD": 0.5
+      },
+      "is_rebal_today": true,
+      "next_rebal": {
+        "is_us_open_today": true,
+        "today_weekday": "周二",
+        "next_rebal_date": "2026-12-15",
+        "next_rebal_weekday": "周二",
+        "next_rebal_signal_close_date": "2026-12-14",
+        "next_rebal_signal_close_weekday": "周一",
+        "next_rebal_label": "切片 B（本月第11交易日）",
+        "trading_days_until_next": 10
+      },
+      "target_weights": {
+        "QLD": 0.0,
+        "DBC": 0.5,
+        "GLD": 0.0,
+        "TLT": 0.0
+      },
+      "target_cash": 0.5,
+      "tranche_a": {
+        "signal_date": "2026-11-30",
+        "tbill_threshold": {
+          "r63": 0.009234,
+          "r126": 0.018147,
+          "r252": 0.036581,
+          "mom": 0.021321
+        },
+        "ranked": [
+          "DBC",
+          "QLD",
+          "TLT",
+          "GLD"
+        ],
+        "top_selected": [
+          "DBC",
+          "QLD"
+        ],
+        "positive": [
+          "DBC"
+        ],
+        "weights": {
+          "QLD": 0.0,
+          "DBC": 0.5,
+          "GLD": 0.0,
+          "TLT": 0.0
+        },
+        "cash_weight": 0.5,
+        "metrics": {
+          "QLD": {
+            "r63": -0.186943,
+            "r126": -0.26308,
+            "r252": 0.038422,
+            "mom": -0.137201,
+            "excess_mom": -0.158521,
+            "rv60": 0.615739,
+            "score": -0.222823,
+            "passed_abs": false
+          },
+          "DBC": {
+            "r63": -0.061661,
+            "r126": -0.020674,
+            "r252": 0.333852,
+            "mom": 0.083839,
+            "excess_mom": 0.062519,
+            "rv60": 0.184349,
+            "score": 0.454784,
+            "passed_abs": true
+          },
+          "GLD": {
+            "r63": -0.186744,
+            "r126": -0.19236,
+            "r252": -0.133039,
+            "mom": -0.170714,
+            "excess_mom": -0.192035,
+            "rv60": 0.25396,
+            "score": -0.672209,
+            "passed_abs": false
+          },
+          "TLT": {
+            "r63": -0.000271,
+            "r126": -0.027309,
+            "r252": -0.058456,
+            "mom": -0.028679,
+            "excess_mom": -0.049999,
+            "rv60": 0.113828,
+            "score": -0.251948,
+            "passed_abs": false
+          }
+        }
+      },
+      "tranche_b": {
+        "signal_date": "2026-11-13",
+        "tbill_threshold": {
+          "r63": 0.008776,
+          "r126": 0.017879,
+          "r252": 0.036486,
+          "mom": 0.021047
+        },
+        "ranked": [
+          "DBC",
+          "QLD",
+          "TLT",
+          "GLD"
+        ],
+        "top_selected": [
+          "DBC",
+          "QLD"
+        ],
+        "positive": [
+          "DBC"
+        ],
+        "weights": {
+          "QLD": 0.0,
+          "DBC": 0.5,
+          "GLD": 0.0,
+          "TLT": 0.0
+        },
+        "cash_weight": 0.5,
+        "metrics": {
+          "QLD": {
+            "r63": -0.154711,
+            "r126": -0.128035,
+            "r252": 0.093743,
+            "mom": -0.063001,
+            "excess_mom": -0.084048,
+            "rv60": 0.473913,
+            "score": -0.132938,
+            "passed_abs": false
+          },
+          "DBC": {
+            "r63": 0.007526,
+            "r126": -0.012825,
+            "r252": 0.381348,
+            "mom": 0.12535,
+            "excess_mom": 0.104303,
+            "rv60": 0.186032,
+            "score": 0.673808,
+            "passed_abs": true
+          },
+          "GLD": {
+            "r63": -0.123406,
+            "r126": -0.148194,
+            "r252": -0.079121,
+            "mom": -0.116907,
+            "excess_mom": -0.137954,
+            "rv60": 0.24277,
+            "score": -0.481555,
+            "passed_abs": false
+          },
+          "TLT": {
+            "r63": -0.012393,
+            "r126": -0.028427,
+            "r252": -0.077769,
+            "mom": -0.03953,
+            "excess_mom": -0.060577,
+            "rv60": 0.108188,
+            "score": -0.36538,
+            "passed_abs": false
+          }
+        }
+      }
+    },
+    "US_S": {
+      "label": "方案 US-S · 全天候4选3（低波稳健）",
+      "top_k": 3,
+      "assets": [
+        "QQQ",
+        "DBC",
+        "GLD",
+        "TLT"
+      ],
+      "asset_caps": {},
+      "is_rebal_today": true,
+      "next_rebal": {
+        "is_us_open_today": true,
+        "today_weekday": "周二",
+        "next_rebal_date": "2026-12-15",
+        "next_rebal_weekday": "周二",
+        "next_rebal_signal_close_date": "2026-12-14",
+        "next_rebal_signal_close_weekday": "周一",
+        "next_rebal_label": "切片 B（本月第11交易日）",
+        "trading_days_until_next": 10
+      },
+      "target_weights": {
+        "QQQ": 0.0,
+        "DBC": 0.5,
+        "GLD": 0.0,
+        "TLT": 0.0
+      },
+      "target_cash": 0.5,
+      "tranche_a": {
+        "signal_date": "2026-11-30",
+        "tbill_threshold": {
+          "r63": 0.009234,
+          "r126": 0.018147,
+          "r252": 0.036581,
+          "mom": 0.021321
+        },
+        "ranked": [
+          "DBC",
+          "QQQ",
+          "TLT",
+          "GLD"
+        ],
+        "top_selected": [
+          "DBC",
+          "QQQ",
+          "TLT"
+        ],
+        "positive": [
+          "DBC"
+        ],
+        "weights": {
+          "QQQ": 0.0,
+          "DBC": 0.5,
+          "GLD": 0.0,
+          "TLT": 0.0
+        },
+        "cash_weight": 0.5,
+        "metrics": {
+          "QQQ": {
+            "r63": -0.080814,
+            "r126": -0.111991,
+            "r252": 0.076468,
+            "mom": -0.038779,
+            "excess_mom": -0.060099,
+            "rv60": 0.31574,
+            "score": -0.122819,
+            "passed_abs": false
+          },
+          "DBC": {
+            "r63": -0.061661,
+            "r126": -0.020674,
+            "r252": 0.333852,
+            "mom": 0.083839,
+            "excess_mom": 0.062519,
+            "rv60": 0.184349,
+            "score": 0.454784,
+            "passed_abs": true
+          },
+          "GLD": {
+            "r63": -0.186744,
+            "r126": -0.19236,
+            "r252": -0.133039,
+            "mom": -0.170714,
+            "excess_mom": -0.192035,
+            "rv60": 0.25396,
+            "score": -0.672209,
+            "passed_abs": false
+          },
+          "TLT": {
+            "r63": -0.000271,
+            "r126": -0.027309,
+            "r252": -0.058456,
+            "mom": -0.028679,
+            "excess_mom": -0.049999,
+            "rv60": 0.113828,
+            "score": -0.251948,
+            "passed_abs": false
+          }
+        }
+      },
+      "tranche_b": {
+        "signal_date": "2026-11-13",
+        "tbill_threshold": {
+          "r63": 0.008776,
+          "r126": 0.017879,
+          "r252": 0.036486,
+          "mom": 0.021047
+        },
+        "ranked": [
+          "DBC",
+          "QQQ",
+          "TLT",
+          "GLD"
+        ],
+        "top_selected": [
+          "DBC",
+          "QQQ",
+          "TLT"
+        ],
+        "positive": [
+          "DBC"
+        ],
+        "weights": {
+          "QQQ": 0.0,
+          "DBC": 0.5,
+          "GLD": 0.0,
+          "TLT": 0.0
+        },
+        "cash_weight": 0.5,
+        "metrics": {
+          "QQQ": {
+            "r63": -0.067507,
+            "r126": -0.038909,
+            "r252": 0.099833,
+            "mom": -0.002194,
+            "excess_mom": -0.023241,
+            "rv60": 0.239592,
+            "score": -0.009158,
+            "passed_abs": false
+          },
+          "DBC": {
+            "r63": 0.007526,
+            "r126": -0.012825,
+            "r252": 0.381348,
+            "mom": 0.12535,
+            "excess_mom": 0.104303,
+            "rv60": 0.186032,
+            "score": 0.673808,
+            "passed_abs": true
+          },
+          "GLD": {
+            "r63": -0.123406,
+            "r126": -0.148194,
+            "r252": -0.079121,
+            "mom": -0.116907,
+            "excess_mom": -0.137954,
+            "rv60": 0.24277,
+            "score": -0.481555,
+            "passed_abs": false
+          },
+          "TLT": {
+            "r63": -0.012393,
+            "r126": -0.028427,
+            "r252": -0.077769,
+            "mom": -0.03953,
+            "excess_mom": -0.060577,
+            "rv60": 0.108188,
+            "score": -0.36538,
+            "passed_abs": false
+          }
+        }
+      }
+    }
+  }
+}
