@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_et": "2026-12-08 01:51 ET",
-  "generated_at_cst": "2026-12-08 14:51 CST",
+  "generated_at_et": "2026-12-08 02:13 ET",
+  "generated_at_cst": "2026-12-08 15:13 CST",
   "asof_et_date": "2026-12-08",
   "exec_trade_date": "2026-12-08",
   "exec_trade_weekday": "周二",
@@ -245,7 +245,7 @@
             "r252": -0.058456,
             "mom": -0.028679,
             "excess_mom": -0.049999,
-            "rv60": 0.113827,
+            "rv60": 0.113828,
             "score": -0.251949,
             "passed_abs": false
           }
@@ -418,7 +418,7 @@
             "r252": -0.058456,
             "mom": -0.028679,
             "excess_mom": -0.049999,
-            "rv60": 0.113827,
+            "rv60": 0.113828,
             "score": -0.251949,
             "passed_abs": false
           }
@@ -590,7 +590,7 @@
             "r252": -0.058456,
             "mom": -0.028679,
             "excess_mom": -0.049999,
-            "rv60": 0.113827,
+            "rv60": 0.113828,
             "score": -0.251949,
             "passed_abs": false
           }
@@ -779,7 +779,7 @@
             "r252": -0.058456,
             "mom": -0.028679,
             "excess_mom": -0.049999,
-            "rv60": 0.113827,
+            "rv60": 0.113828,
             "score": -0.251949,
             "passed_abs": false
           }
