@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at_et": "2026-12-10 05:56 ET",
-  "generated_at_cst": "2026-12-10 18:56 CST",
-  "asof_et_date": "2026-12-10",
-  "exec_trade_date": "2026-12-10",
-  "exec_trade_weekday": "周四",
-  "expected_close_date": "2026-12-09",
+  "generated_at_et": "2026-12-11 01:04 ET",
+  "generated_at_cst": "2026-12-11 14:04 CST",
+  "asof_et_date": "2026-12-11",
+  "exec_trade_date": "2026-12-11",
+  "exec_trade_weekday": "周五",
+  "expected_close_date": "2026-12-10",
   "preorder_mode": false,
   "waiting_close": false,
   "data_ready_count": 6,
   "pending_tickers": [],
   "data_source": "yahoo_finance_live",
-  "last_us_close_date": "2026-12-09",
-  "tbill_apy_est": 0.0379,
+  "last_us_close_date": "2026-12-10",
+  "tbill_apy_est": 0.0375,
   "calendar": {
     "cur_month": "2026-12",
-    "exec_td_num": 8,
+    "exec_td_num": 9,
     "is_us_open_today": true,
-    "today_weekday": "周四",
+    "today_weekday": "周五",
     "is_exec_rebal_day": false,
     "exec_rebal_label": "",
     "is_tranche_a_day": false,
@@ -101,54 +101,54 @@
   },
   "latest_prices": {
     "QQQ": {
-      "price": 653.69,
-      "date": "2026-12-09",
-      "chg_1d": 0.006095
+      "price": 632.6,
+      "date": "2026-12-10",
+      "chg_1d": -0.032263
     },
     "QLD": {
-      "price": 72.19,
-      "date": "2026-12-09",
-      "chg_1d": 0.012625
+      "price": 67.44,
+      "date": "2026-12-10",
+      "chg_1d": -0.065799
     },
     "DBC": {
-      "price": 29.73,
-      "date": "2026-12-09",
-      "chg_1d": 0.006432
+      "price": 29.31,
+      "date": "2026-12-10",
+      "chg_1d": -0.014127
     },
     "GLD": {
-      "price": 352.71,
-      "date": "2026-12-09",
-      "chg_1d": 0.023505
+      "price": 338.14,
+      "date": "2026-12-10",
+      "chg_1d": -0.041309
     },
     "TLT": {
-      "price": 81.07,
-      "date": "2026-12-09",
-      "chg_1d": 0.008584
+      "price": 81.55,
+      "date": "2026-12-10",
+      "chg_1d": 0.005921
     },
     "SHV": {
-      "price": 110.1,
-      "date": "2026-12-09",
-      "chg_1d": 9.1e-05
+      "price": 110.12,
+      "date": "2026-12-10",
+      "chg_1d": 0.000182
     },
     "QQQM": {
-      "price": 269.17,
-      "date": "2026-12-09",
-      "chg_1d": 0.00613
+      "price": 260.51,
+      "date": "2026-12-10",
+      "chg_1d": -0.032173
     },
     "PDBC": {
-      "price": 13.31,
-      "date": "2026-12-09",
-      "chg_1d": 0.00757
+      "price": 13.12,
+      "date": "2026-12-10",
+      "chg_1d": -0.013899
     },
     "GLDM": {
-      "price": 76.13,
-      "date": "2026-12-09",
-      "chg_1d": 0.023115
+      "price": 73.01,
+      "date": "2026-12-10",
+      "chg_1d": -0.040982
     },
     "SGOV": {
-      "price": 100.49,
-      "date": "2026-12-09",
-      "chg_1d": 0.0
+      "price": 100.5,
+      "date": "2026-12-10",
+      "chg_1d": 0.0001
     }
   },
   "presets": {
@@ -165,13 +165,13 @@
       "is_rebal_today": false,
       "next_rebal": {
         "is_us_open_today": true,
-        "today_weekday": "周四",
+        "today_weekday": "周五",
         "next_rebal_date": "2026-12-15",
         "next_rebal_weekday": "周二",
         "next_rebal_signal_close_date": "2026-12-14",
         "next_rebal_signal_close_weekday": "周一",
         "next_rebal_label": "切片 B（本月第11交易日）",
-        "trading_days_until_next": 3
+        "trading_days_until_next": 2
       },
       "target_weights": {
         "QQQ": 0.0,
@@ -212,7 +212,7 @@
           "QQQ": {
             "r63": -0.080814,
             "r126": -0.111991,
-            "r252": 0.076469,
+            "r252": 0.076468,
             "mom": -0.038779,
             "excess_mom": -0.060099,
             "rv60": 0.31574,
@@ -246,7 +246,7 @@
             "mom": -0.028679,
             "excess_mom": -0.049999,
             "rv60": 0.113827,
-            "score": -0.25195,
+            "score": -0.251949,
             "passed_abs": false
           }
         }
@@ -255,7 +255,7 @@
         "signal_date": "2026-11-13",
         "tbill_threshold": {
           "r63": 0.008776,
-          "r126": 0.017879,
+          "r126": 0.017878,
           "r252": 0.036486,
           "mom": 0.021047
         },
@@ -314,10 +314,10 @@
             "r63": -0.012393,
             "r126": -0.028426,
             "r252": -0.077769,
-            "mom": -0.03953,
+            "mom": -0.039529,
             "excess_mom": -0.060576,
-            "rv60": 0.108187,
-            "score": -0.36538,
+            "rv60": 0.108188,
+            "score": -0.365379,
             "passed_abs": false
           }
         }
@@ -338,13 +338,13 @@
       "is_rebal_today": false,
       "next_rebal": {
         "is_us_open_today": true,
-        "today_weekday": "周四",
+        "today_weekday": "周五",
         "next_rebal_date": "2026-12-15",
         "next_rebal_weekday": "周二",
         "next_rebal_signal_close_date": "2026-12-14",
         "next_rebal_signal_close_weekday": "周一",
         "next_rebal_label": "切片 B（本月第11交易日）",
-        "trading_days_until_next": 3
+        "trading_days_until_next": 2
       },
       "target_weights": {
         "QLD": 0.0,
@@ -386,7 +386,7 @@
             "r63": -0.186943,
             "r126": -0.26308,
             "r252": 0.038422,
-            "mom": -0.1372,
+            "mom": -0.137201,
             "excess_mom": -0.158521,
             "rv60": 0.615739,
             "score": -0.222823,
@@ -419,7 +419,7 @@
             "mom": -0.028679,
             "excess_mom": -0.049999,
             "rv60": 0.113827,
-            "score": -0.25195,
+            "score": -0.251949,
             "passed_abs": false
           }
         }
@@ -428,7 +428,7 @@
         "signal_date": "2026-11-13",
         "tbill_threshold": {
           "r63": 0.008776,
-          "r126": 0.017879,
+          "r126": 0.017878,
           "r252": 0.036486,
           "mom": 0.021047
         },
@@ -487,10 +487,10 @@
             "r63": -0.012393,
             "r126": -0.028426,
             "r252": -0.077769,
-            "mom": -0.03953,
+            "mom": -0.039529,
             "excess_mom": -0.060576,
-            "rv60": 0.108187,
-            "score": -0.36538,
+            "rv60": 0.108188,
+            "score": -0.365379,
             "passed_abs": false
           }
         }
@@ -509,13 +509,13 @@
       "is_rebal_today": false,
       "next_rebal": {
         "is_us_open_today": true,
-        "today_weekday": "周四",
+        "today_weekday": "周五",
         "next_rebal_date": "2026-12-15",
         "next_rebal_weekday": "周二",
         "next_rebal_signal_close_date": "2026-12-14",
         "next_rebal_signal_close_weekday": "周一",
         "next_rebal_label": "切片 B（本月第11交易日）",
-        "trading_days_until_next": 3
+        "trading_days_until_next": 2
       },
       "target_weights": {
         "QQQ": 0.0,
@@ -557,7 +557,7 @@
           "QQQ": {
             "r63": -0.080814,
             "r126": -0.111991,
-            "r252": 0.076469,
+            "r252": 0.076468,
             "mom": -0.038779,
             "excess_mom": -0.060099,
             "rv60": 0.31574,
@@ -591,7 +591,7 @@
             "mom": -0.028679,
             "excess_mom": -0.049999,
             "rv60": 0.113827,
-            "score": -0.25195,
+            "score": -0.251949,
             "passed_abs": false
           }
         }
@@ -600,7 +600,7 @@
         "signal_date": "2026-11-13",
         "tbill_threshold": {
           "r63": 0.008776,
-          "r126": 0.017879,
+          "r126": 0.017878,
           "r252": 0.036486,
           "mom": 0.021047
         },
@@ -660,10 +660,10 @@
             "r63": -0.012393,
             "r126": -0.028426,
             "r252": -0.077769,
-            "mom": -0.03953,
+            "mom": -0.039529,
             "excess_mom": -0.060576,
-            "rv60": 0.108187,
-            "score": -0.36538,
+            "rv60": 0.108188,
+            "score": -0.365379,
             "passed_abs": false
           }
         }
@@ -685,13 +685,13 @@
       "is_rebal_today": false,
       "next_rebal": {
         "is_us_open_today": true,
-        "today_weekday": "周四",
+        "today_weekday": "周五",
         "next_rebal_date": "2026-12-15",
         "next_rebal_weekday": "周二",
         "next_rebal_signal_close_date": "2026-12-14",
         "next_rebal_signal_close_weekday": "周一",
         "next_rebal_label": "切片 B（本月第11交易日）",
-        "trading_days_until_next": 3
+        "trading_days_until_next": 2
       },
       "target_weights": {
         "QQQ": 0.0,
@@ -736,7 +736,7 @@
           "QQQ": {
             "r63": -0.080814,
             "r126": -0.111991,
-            "r252": 0.076469,
+            "r252": 0.076468,
             "mom": -0.038779,
             "excess_mom": -0.060099,
             "rv60": 0.31574,
@@ -747,7 +747,7 @@
             "r63": -0.186943,
             "r126": -0.26308,
             "r252": 0.038422,
-            "mom": -0.1372,
+            "mom": -0.137201,
             "excess_mom": -0.158521,
             "rv60": 0.615739,
             "score": -0.222823,
@@ -780,7 +780,7 @@
             "mom": -0.028679,
             "excess_mom": -0.049999,
             "rv60": 0.113827,
-            "score": -0.25195,
+            "score": -0.251949,
             "passed_abs": false
           }
         }
@@ -789,7 +789,7 @@
         "signal_date": "2026-11-13",
         "tbill_threshold": {
           "r63": 0.008776,
-          "r126": 0.017879,
+          "r126": 0.017878,
           "r252": 0.036486,
           "mom": 0.021047
         },
@@ -861,10 +861,10 @@
             "r63": -0.012393,
             "r126": -0.028426,
             "r252": -0.077769,
-            "mom": -0.03953,
+            "mom": -0.039529,
             "excess_mom": -0.060576,
-            "rv60": 0.108187,
-            "score": -0.36538,
+            "rv60": 0.108188,
+            "score": -0.365379,
             "passed_abs": false
           }
         }
