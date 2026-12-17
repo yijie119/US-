@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at_et": "2026-12-16 21:55 ET",
-  "generated_at_cst": "2026-12-17 10:55 CST",
-  "asof_et_date": "2026-12-16",
+  "generated_at_et": "2026-12-17 13:00 ET",
+  "generated_at_cst": "2026-12-18 02:00 CST",
+  "asof_et_date": "2026-12-17",
   "exec_trade_date": "2026-12-17",
   "exec_trade_weekday": "周四",
   "expected_close_date": "2026-12-16",
-  "preorder_mode": true,
+  "preorder_mode": false,
   "waiting_close": false,
   "data_ready_count": 6,
   "pending_tickers": [],
@@ -17,7 +17,7 @@
     "cur_month": "2026-12",
     "exec_td_num": 13,
     "is_us_open_today": true,
-    "today_weekday": "周三",
+    "today_weekday": "周四",
     "is_exec_rebal_day": false,
     "exec_rebal_label": "",
     "is_tranche_a_day": false,
@@ -212,7 +212,7 @@
           "QQQ": {
             "r63": -0.080814,
             "r126": -0.111991,
-            "r252": 0.076468,
+            "r252": 0.076469,
             "mom": -0.038779,
             "excess_mom": -0.060099,
             "rv60": 0.31574,
@@ -246,7 +246,7 @@
             "mom": -0.028679,
             "excess_mom": -0.049999,
             "rv60": 0.113827,
-            "score": -0.251949,
+            "score": -0.25195,
             "passed_abs": false
           }
         }
@@ -386,7 +386,7 @@
             "r63": -0.186943,
             "r126": -0.26308,
             "r252": 0.038422,
-            "mom": -0.137201,
+            "mom": -0.1372,
             "excess_mom": -0.158521,
             "rv60": 0.615739,
             "score": -0.222823,
@@ -419,7 +419,7 @@
             "mom": -0.028679,
             "excess_mom": -0.049999,
             "rv60": 0.113827,
-            "score": -0.251949,
+            "score": -0.25195,
             "passed_abs": false
           }
         }
@@ -557,7 +557,7 @@
           "QQQ": {
             "r63": -0.080814,
             "r126": -0.111991,
-            "r252": 0.076468,
+            "r252": 0.076469,
             "mom": -0.038779,
             "excess_mom": -0.060099,
             "rv60": 0.31574,
@@ -591,7 +591,7 @@
             "mom": -0.028679,
             "excess_mom": -0.049999,
             "rv60": 0.113827,
-            "score": -0.251949,
+            "score": -0.25195,
             "passed_abs": false
           }
         }
@@ -736,7 +736,7 @@
           "QQQ": {
             "r63": -0.080814,
             "r126": -0.111991,
-            "r252": 0.076468,
+            "r252": 0.076469,
             "mom": -0.038779,
             "excess_mom": -0.060099,
             "rv60": 0.31574,
@@ -747,7 +747,7 @@
             "r63": -0.186943,
             "r126": -0.26308,
             "r252": 0.038422,
-            "mom": -0.137201,
+            "mom": -0.1372,
             "excess_mom": -0.158521,
             "rv60": 0.615739,
             "score": -0.222823,
@@ -780,7 +780,7 @@
             "mom": -0.028679,
             "excess_mom": -0.049999,
             "rv60": 0.113827,
-            "score": -0.251949,
+            "score": -0.25195,
             "passed_abs": false
           }
         }
