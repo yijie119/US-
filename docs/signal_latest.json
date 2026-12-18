@@ -1,18 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at_et": "2026-12-17 19:53 ET",
-  "generated_at_cst": "2026-12-18 08:53 CST",
+  "generated_at_et": "2026-12-17 20:51 ET",
+  "generated_at_cst": "2026-12-18 09:51 CST",
   "asof_et_date": "2026-12-17",
   "exec_trade_date": "2026-12-18",
   "exec_trade_weekday": "周五",
   "expected_close_date": "2026-12-17",
   "preorder_mode": true,
-  "waiting_close": false,
-  "data_ready_count": 6,
-  "pending_tickers": [],
+  "waiting_close": true,
+  "data_ready_count": 0,
+  "pending_tickers": [
+    "QQQ",
+    "QLD",
+    "DBC",
+    "GLD",
+    "TLT",
+    "SHV"
+  ],
   "data_source": "yahoo_finance_live",
-  "last_us_close_date": "2026-12-17",
-  "tbill_apy_est": 0.0379,
+  "last_us_close_date": "2026-12-16",
+  "tbill_apy_est": 0.0387,
   "calendar": {
     "cur_month": "2026-12",
     "exec_td_num": 14,
@@ -24,7 +31,9 @@
     "is_tranche_b_day": false,
     "tranche_b_label": "2026-12 第10交易日收盘 (本月切片B)"
   },
-  "warnings": [],
+  "warnings": [
+    "Yahoo Finance 尚未齐备 2026-12-17 美股收盘价（已就绪 0/6，待补：QQQ,QLD,DBC,GLD,TLT,SHV），稍后将自动重试。"
+  ],
   "asset_meta": {
     "QQQ": {
       "code": "QQQ",
@@ -101,54 +110,54 @@
   },
   "latest_prices": {
     "QQQ": {
-      "price": 667.39,
-      "date": "2026-12-17",
-      "chg_1d": 0.044527
+      "price": 638.94,
+      "date": "2026-12-16",
+      "chg_1d": 0.019807
     },
     "QLD": {
-      "price": 74.78,
-      "date": "2026-12-17",
-      "chg_1d": 0.089293
+      "price": 68.65,
+      "date": "2026-12-16",
+      "chg_1d": 0.03905
     },
     "DBC": {
-      "price": 29.19,
-      "date": "2026-12-17",
-      "chg_1d": 0.020273
+      "price": 28.61,
+      "date": "2026-12-16",
+      "chg_1d": 0.007394
     },
     "GLD": {
-      "price": 339.19,
-      "date": "2026-12-17",
-      "chg_1d": 0.012236
+      "price": 335.09,
+      "date": "2026-12-16",
+      "chg_1d": -0.011913
     },
     "TLT": {
-      "price": 80.58,
-      "date": "2026-12-17",
-      "chg_1d": -0.012984
+      "price": 81.64,
+      "date": "2026-12-16",
+      "chg_1d": -0.008381
     },
     "SHV": {
-      "price": 110.19,
-      "date": "2026-12-17",
+      "price": 110.18,
+      "date": "2026-12-16",
       "chg_1d": 9.1e-05
     },
     "QQQM": {
-      "price": 274.84,
-      "date": "2026-12-17",
-      "chg_1d": 0.044979
+      "price": 263.01,
+      "date": "2026-12-16",
+      "chg_1d": 0.019616
     },
     "PDBC": {
-      "price": 13.05,
-      "date": "2026-12-17",
-      "chg_1d": 0.018735
+      "price": 12.81,
+      "date": "2026-12-16",
+      "chg_1d": 0.009456
     },
     "GLDM": {
-      "price": 73.23,
-      "date": "2026-12-17",
-      "chg_1d": 0.012163
+      "price": 72.35,
+      "date": "2026-12-16",
+      "chg_1d": -0.011747
     },
     "SGOV": {
       "price": 100.58,
-      "date": "2026-12-17",
-      "chg_1d": 0.0
+      "date": "2026-12-16",
+      "chg_1d": 9.9e-05
     }
   },
   "presets": {
@@ -212,7 +221,7 @@
           "QQQ": {
             "r63": -0.080814,
             "r126": -0.111991,
-            "r252": 0.076469,
+            "r252": 0.076468,
             "mom": -0.038779,
             "excess_mom": -0.060099,
             "rv60": 0.31574,
@@ -386,7 +395,7 @@
             "r63": -0.186943,
             "r126": -0.26308,
             "r252": 0.038422,
-            "mom": -0.1372,
+            "mom": -0.137201,
             "excess_mom": -0.158521,
             "rv60": 0.615739,
             "score": -0.222823,
@@ -557,7 +566,7 @@
           "QQQ": {
             "r63": -0.080814,
             "r126": -0.111991,
-            "r252": 0.076469,
+            "r252": 0.076468,
             "mom": -0.038779,
             "excess_mom": -0.060099,
             "rv60": 0.31574,
@@ -736,7 +745,7 @@
           "QQQ": {
             "r63": -0.080814,
             "r126": -0.111991,
-            "r252": 0.076469,
+            "r252": 0.076468,
             "mom": -0.038779,
             "excess_mom": -0.060099,
             "rv60": 0.31574,
@@ -747,7 +756,7 @@
             "r63": -0.186943,
             "r126": -0.26308,
             "r252": 0.038422,
-            "mom": -0.1372,
+            "mom": -0.137201,
             "excess_mom": -0.158521,
             "rv60": 0.615739,
             "score": -0.222823,
