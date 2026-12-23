@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at_et": "2026-12-22 21:59 ET",
-  "generated_at_cst": "2026-12-23 10:59 CST",
-  "asof_et_date": "2026-12-22",
+  "generated_at_et": "2026-12-23 14:14 ET",
+  "generated_at_cst": "2026-12-24 03:14 CST",
+  "asof_et_date": "2026-12-23",
   "exec_trade_date": "2026-12-23",
   "exec_trade_weekday": "周三",
   "expected_close_date": "2026-12-22",
-  "preorder_mode": true,
+  "preorder_mode": false,
   "waiting_close": true,
   "data_ready_count": 0,
   "pending_tickers": [
@@ -24,7 +24,7 @@
     "cur_month": "2026-12",
     "exec_td_num": 17,
     "is_us_open_today": true,
-    "today_weekday": "周二",
+    "today_weekday": "周三",
     "is_exec_rebal_day": false,
     "exec_rebal_label": "",
     "is_tranche_a_day": false,
@@ -193,7 +193,7 @@
         "signal_date": "2026-11-30",
         "tbill_threshold": {
           "r63": 0.009234,
-          "r126": 0.018146,
+          "r126": 0.018147,
           "r252": 0.036581,
           "mom": 0.021321
         },
@@ -255,7 +255,7 @@
             "mom": -0.028679,
             "excess_mom": -0.049999,
             "rv60": 0.113827,
-            "score": -0.251949,
+            "score": -0.25195,
             "passed_abs": false
           }
         }
@@ -366,7 +366,7 @@
         "signal_date": "2026-11-30",
         "tbill_threshold": {
           "r63": 0.009234,
-          "r126": 0.018146,
+          "r126": 0.018147,
           "r252": 0.036581,
           "mom": 0.021321
         },
@@ -395,7 +395,7 @@
             "r63": -0.186943,
             "r126": -0.26308,
             "r252": 0.038422,
-            "mom": -0.137201,
+            "mom": -0.1372,
             "excess_mom": -0.158521,
             "rv60": 0.615739,
             "score": -0.222823,
@@ -428,7 +428,7 @@
             "mom": -0.028679,
             "excess_mom": -0.049999,
             "rv60": 0.113827,
-            "score": -0.251949,
+            "score": -0.25195,
             "passed_abs": false
           }
         }
@@ -537,7 +537,7 @@
         "signal_date": "2026-11-30",
         "tbill_threshold": {
           "r63": 0.009234,
-          "r126": 0.018146,
+          "r126": 0.018147,
           "r252": 0.036581,
           "mom": 0.021321
         },
@@ -600,7 +600,7 @@
             "mom": -0.028679,
             "excess_mom": -0.049999,
             "rv60": 0.113827,
-            "score": -0.251949,
+            "score": -0.25195,
             "passed_abs": false
           }
         }
@@ -714,7 +714,7 @@
         "signal_date": "2026-11-30",
         "tbill_threshold": {
           "r63": 0.009234,
-          "r126": 0.018146,
+          "r126": 0.018147,
           "r252": 0.036581,
           "mom": 0.021321
         },
@@ -756,7 +756,7 @@
             "r63": -0.186943,
             "r126": -0.26308,
             "r252": 0.038422,
-            "mom": -0.137201,
+            "mom": -0.1372,
             "excess_mom": -0.158521,
             "rv60": 0.615739,
             "score": -0.222823,
@@ -789,7 +789,7 @@
             "mom": -0.028679,
             "excess_mom": -0.049999,
             "rv60": 0.113827,
-            "score": -0.251949,
+            "score": -0.25195,
             "passed_abs": false
           }
         }
