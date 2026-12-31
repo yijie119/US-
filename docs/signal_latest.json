@@ -1,21 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at_et": "2026-12-30 14:50 ET",
-  "generated_at_cst": "2026-12-31 03:50 CST",
+  "generated_at_et": "2026-12-30 20:14 ET",
+  "generated_at_cst": "2026-12-31 09:14 CST",
   "asof_et_date": "2026-12-30",
-  "exec_trade_date": "2026-12-30",
-  "exec_trade_weekday": "周三",
-  "expected_close_date": "2026-12-29",
-  "preorder_mode": false,
-  "waiting_close": false,
-  "data_ready_count": 6,
-  "pending_tickers": [],
+  "exec_trade_date": "2026-12-31",
+  "exec_trade_weekday": "周四",
+  "expected_close_date": "2026-12-30",
+  "preorder_mode": true,
+  "waiting_close": true,
+  "data_ready_count": 0,
+  "pending_tickers": [
+    "QQQ",
+    "QLD",
+    "DBC",
+    "GLD",
+    "TLT",
+    "SHV"
+  ],
   "data_source": "yahoo_finance_live",
   "last_us_close_date": "2026-12-29",
   "tbill_apy_est": 0.0399,
   "calendar": {
     "cur_month": "2026-12",
-    "exec_td_num": 21,
+    "exec_td_num": 22,
     "is_us_open_today": true,
     "today_weekday": "周三",
     "is_exec_rebal_day": false,
@@ -24,7 +31,9 @@
     "is_tranche_b_day": false,
     "tranche_b_label": "2026-12 第10交易日收盘 (本月切片B)"
   },
-  "warnings": [],
+  "warnings": [
+    "Yahoo Finance 尚未齐备 2026-12-30 美股收盘价（已就绪 0/6，待补：QQQ,QLD,DBC,GLD,TLT,SHV），稍后将自动重试。"
+  ],
   "asset_meta": {
     "QQQ": {
       "code": "QQQ",
@@ -165,13 +174,13 @@
       "is_rebal_today": false,
       "next_rebal": {
         "is_us_open_today": true,
-        "today_weekday": "周三",
+        "today_weekday": "周四",
         "next_rebal_date": "2027-01-04",
         "next_rebal_weekday": "周一",
         "next_rebal_signal_close_date": "2026-12-31",
         "next_rebal_signal_close_weekday": "周四",
         "next_rebal_label": "切片 A（下月第1交易日）",
-        "trading_days_until_next": 2
+        "trading_days_until_next": 1
       },
       "target_weights": {
         "QQQ": 0.0,
@@ -338,13 +347,13 @@
       "is_rebal_today": false,
       "next_rebal": {
         "is_us_open_today": true,
-        "today_weekday": "周三",
+        "today_weekday": "周四",
         "next_rebal_date": "2027-01-04",
         "next_rebal_weekday": "周一",
         "next_rebal_signal_close_date": "2026-12-31",
         "next_rebal_signal_close_weekday": "周四",
         "next_rebal_label": "切片 A（下月第1交易日）",
-        "trading_days_until_next": 2
+        "trading_days_until_next": 1
       },
       "target_weights": {
         "QLD": 0.0,
@@ -509,13 +518,13 @@
       "is_rebal_today": false,
       "next_rebal": {
         "is_us_open_today": true,
-        "today_weekday": "周三",
+        "today_weekday": "周四",
         "next_rebal_date": "2027-01-04",
         "next_rebal_weekday": "周一",
         "next_rebal_signal_close_date": "2026-12-31",
         "next_rebal_signal_close_weekday": "周四",
         "next_rebal_label": "切片 A（下月第1交易日）",
-        "trading_days_until_next": 2
+        "trading_days_until_next": 1
       },
       "target_weights": {
         "QQQ": 0.0,
@@ -685,13 +694,13 @@
       "is_rebal_today": false,
       "next_rebal": {
         "is_us_open_today": true,
-        "today_weekday": "周三",
+        "today_weekday": "周四",
         "next_rebal_date": "2027-01-04",
         "next_rebal_weekday": "周一",
         "next_rebal_signal_close_date": "2026-12-31",
         "next_rebal_signal_close_weekday": "周四",
         "next_rebal_label": "切片 A（下月第1交易日）",
-        "trading_days_until_next": 2
+        "trading_days_until_next": 1
       },
       "target_weights": {
         "QQQ": 0.0,
