@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at_et": "2026-12-30 22:14 ET",
-  "generated_at_cst": "2026-12-31 11:14 CST",
-  "asof_et_date": "2026-12-30",
+  "generated_at_et": "2026-12-31 15:05 ET",
+  "generated_at_cst": "2027-01-01 04:05 CST",
+  "asof_et_date": "2026-12-31",
   "exec_trade_date": "2026-12-31",
   "exec_trade_weekday": "周四",
   "expected_close_date": "2026-12-30",
-  "preorder_mode": true,
+  "preorder_mode": false,
   "waiting_close": false,
   "data_ready_count": 6,
   "pending_tickers": [],
@@ -17,7 +17,7 @@
     "cur_month": "2026-12",
     "exec_td_num": 22,
     "is_us_open_today": true,
-    "today_weekday": "周三",
+    "today_weekday": "周四",
     "is_exec_rebal_day": false,
     "exec_rebal_label": "",
     "is_tranche_a_day": false,
@@ -246,7 +246,7 @@
             "mom": -0.028679,
             "excess_mom": -0.049999,
             "rv60": 0.113827,
-            "score": -0.25195,
+            "score": -0.251949,
             "passed_abs": false
           }
         }
@@ -389,7 +389,7 @@
             "mom": -0.1372,
             "excess_mom": -0.158521,
             "rv60": 0.615739,
-            "score": -0.222823,
+            "score": -0.222822,
             "passed_abs": false
           },
           "DBC": {
@@ -419,7 +419,7 @@
             "mom": -0.028679,
             "excess_mom": -0.049999,
             "rv60": 0.113827,
-            "score": -0.25195,
+            "score": -0.251949,
             "passed_abs": false
           }
         }
@@ -591,7 +591,7 @@
             "mom": -0.028679,
             "excess_mom": -0.049999,
             "rv60": 0.113827,
-            "score": -0.25195,
+            "score": -0.251949,
             "passed_abs": false
           }
         }
@@ -750,7 +750,7 @@
             "mom": -0.1372,
             "excess_mom": -0.158521,
             "rv60": 0.615739,
-            "score": -0.222823,
+            "score": -0.222822,
             "passed_abs": false
           },
           "DBC": {
@@ -780,7 +780,7 @@
             "mom": -0.028679,
             "excess_mom": -0.049999,
             "rv60": 0.113827,
-            "score": -0.25195,
+            "score": -0.251949,
             "passed_abs": false
           }
         }
